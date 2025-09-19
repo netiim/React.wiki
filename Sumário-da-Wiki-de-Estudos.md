@@ -10,8 +10,6 @@ Aqui você encontra os principais tópicos organizados de forma simples para nav
 
 ## 🔹 Conceitos
 - [Mapa Mental: React, Vite, Next.js e Ferramentas Relacionadas](Mapa-Mental:-React,-Vite,-Next.js-e-Ferramentas-Relacionadas)
-
-## 🔹 Ferramentas e Frameworks
 - [React frameworks (Vite, Next.js)](React-frameworks-(Vite,-Next.js))
 
 ---
