@@ -14,5 +14,3 @@ Aqui você encontra os principais tópicos organizados de forma simples para nav
 
 ## 🔹 Projetos
 ---
-
-✍️ *A cada novo conteúdo, basta adicionar o link acima para manter o sumário atualizado.*
