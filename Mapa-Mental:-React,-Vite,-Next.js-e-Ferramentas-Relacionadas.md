@@ -1,5 +1,3 @@
-# Mapa Mental: React, Vite, Next.js e Ferramentas Relacionadas
-
 - **React** 🧩
   - Biblioteca para construir interfaces de usuário.
   - Precisa de ferramentas extras para compilar JSX e organizar o projeto.
