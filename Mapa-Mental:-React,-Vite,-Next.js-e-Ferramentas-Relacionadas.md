@@ -40,3 +40,4 @@
 - **React** → Biblioteca (como o C#).  
 - **Next.js** → Framework em cima do React (como o .NET em cima do C#).  
 - **Vite/Webpack** → Ferramentas de build/compiladores (como MSBuild ou Roslyn no .NET).  
+
